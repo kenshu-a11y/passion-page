@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- ✏️ CHANGE THIS: Update the title to match your passion topic -->
+    <title>nsw page
+    </title>
+</head>
+
+<body>
+
+    <!-- =====================================================================
+         HERO SECTION
+         This is the big banner at the top of your page.
+         ✏️ CHANGE: Replace the text between the tags with your page title.
+         ✏️ CHANGE: You can also swap the background image in style.css.
+         ===================================================================== -->
+    <section class="hero">
+        <div class="hero-text">NSW Blues 2026!
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         INTRO SECTION
+         A short paragraph introducing your topic to your audience.
+         ✏️ CHANGE: Replace ALL the placeholder text below with your own words.
+         ===================================================================== -->
+    <section class="intro">
+        <h2>NSW 2026</h2>
+        <p> Join us on Wednesday, July 8, 2026 at Suncorp Stadium Brisbane Australia, to watch the serie finals against QLD and NSW.<br>The NSW are the rugby league team that represents the New South Wales in the State of Origin series against Queensland. Know for their players, teamwork, comebacks, and fighting spirit to never give up. The NSW have produced many great players in the NRL today (Nathan Cleary, Latrell Mitchell). For many NSW fan's, during the State of Origin period, the NSW team bring's hope to the state of NSW and bring NSW fans together as one peaceful community.
+        </p>
+    </section>
+
+
+    <!-- =====================================================================
+         MAIN CONTENT SECTION
+         Three cards with images and captions about your topic.
+         ✏️ CHANGE: Replace the placeholder images with your own (put them in the images/ folder).
+         ✏️ CHANGE: Replace the alt text and captions with something meaningful.
+         ===================================================================== -->
+    <section class="topic">
+        <div class="topic-title">
+            <h1>Some of our best Players</h1>
+        </div>
+
+        <div class="topic-content">
+
+            <!-- Card 1 -->
+            <div class="topic-card">
+                <img src="images (1).jpg" alt="Describe your image here">
+                <h2 class="topic-card-text">Nathan Cleary 
+                    MVP of Game 1 NSW<br> After an amazing preformance in game one, fans were hyping Nathan Cleary up, giving him nicknames such as, 'Imortal' and 'Iceman'. He is considered one of the best, if not the best player in the NRL competition today.
+                </h2>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="topic-card">
+                <img src="download (2) copy.jpg" alt="Describe your image here">
+                <h2 class="topic-card-text">Cameron Murray MVP Game 2 NSW<br>After being subbed in during game 1 and 2, the fan's saw an impact from Cameron Murray, in defense and offense. Fans now want Cameron Murray to start game 3. </h2>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="topic-card">
+                <img src="images (5).jpg" alt="Describe your image here">
+                <h2 class="topic-card-text">Haumole Olakau'atu Fans Reccomendation<br> After an amazing preformance in game 1, fans were saying how beautiful he played. After not getting selected in game 2, fans told Laurie Daley(NSW head coach 2026) to put him back in. </h2>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         HIDDEN "DID YOU KNOW?" SECTION — JAVASCRIPT REVEAL
+         This section is hidden when the page loads.
+         When the user clicks the button, JavaScript shows the hidden content.
+         ✏️ CHANGE: Replace the fact text with an interesting fact about your topic.
+         ✏️ DO NOT DELETE: Keep the id="hidden-fact" and id="reveal-btn" as they are —
+             the JavaScript below needs these exact names to work.
+         ===================================================================== -->
+    <section class="fact-section">
+        <div class="topic-title">
+            <h1>Latest News<h1>
+        </div>
+
+        <div class="fact-container">
+            <button id="reveal-btn" onclick="revealFact()">NSW Predicted Lineup</button>
+
+            <!-- This div is hidden until the button is clicked -->
+            <div id="hidden-fact" class="hidden">
+                <p>This is the predicted line up NSW fans made for game 3:
+                   <br>
+                    <br>1. James Tedesco<br>
+2. Brian To'o <br>
+3. Tolu Koula<br>
+4. Latrell Mitchell*<br>
+5. Mark Nawaqanitawase<br>
+6. Ethan Strange<br>
+7. Nathan Cleary<br>
+8. Payne Haas<br>
+9. Reece Robson<br>
+10. Addin Fonua-Blake<br>
+11. Hudson Young<br>
+12. Haumole Olakau’atu<br>
+13. Cameron Murray<br>
+<br>
+14. Isaah Yeo (c)<br>
+15. Api Koroisau<br>
+16. Mitch Barnett<br>
+17. Liam Martin<br>
+18. Isaiya Katoa<br>
+19. Jack Bostock<br>
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         FOOTER
+         ✏️ CHANGE: Replace "Student Name" with your actual name.
+         ✏️ CHANGE: Update the year if needed.
+         ===================================================================== -->
+    <footer class="footer">
+        <p>&copy; 2026 My Passion Page — By Kenshu</p>
+    </footer>
+
+
+    <!-- =====================================================================
+         JAVASCRIPT
+         This script makes the hidden fact section appear when the button is clicked.
+         ⚠️  DO NOT EDIT this section unless you know what you are doing.
+         ===================================================================== -->
+    <script>
+        function revealFact() {
+            // Find the hidden section and the button
+            var fact = document.getElementById("hidden-fact");
+            var btn = document.getElementById("reveal-btn");
+
+            // Show the hidden section
+            fact.classList.remove("hidden");
+            fact.classList.add("visible");
+
+            // Change the button text so the user knows it worked
+            btn.textContent = "There it is!";
+            btn.disabled = true;
+        }
+    </script>
+
+</body>
+</html>
